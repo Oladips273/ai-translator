@@ -1,0 +1,8 @@
+{
+  "name": "Remix: VoxLinguist AI",
+  "description": "Real-time translation and high-quality AI voice-overs with offline history and pro features.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
